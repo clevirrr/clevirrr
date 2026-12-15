@@ -3,7 +3,11 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ .</em>
+- 💡 <em>✏️ A technology enthusiast with a strong interest in Cloud Computing, IT Infrastructure, and emerging technologies.
+
+I enjoy exploring new tools, experimenting with ideas, and turning curiosity into knowledge.
+
+Always learning. Always building. Never stop exploring..</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
