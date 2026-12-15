@@ -8,22 +8,6 @@
 I enjoy exploring new tools, experimenting with ideas, and turning curiosity into knowledge.
 Always learning. Always building. Never stop exploring..</em>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=clevirrr"><img src="https://www.gitskins.com/api/section/stats?username=clevirrr&theme=github-dark&mode=dark" alt="clevirrr's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=clevirrr&theme=nightowl&hide_border=true&cache_seconds=86400" alt="clevirrr's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=clevirrr&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=clevirrr&theme=github-dark&mode=dark" alt="clevirrr's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=clevirrr&theme=github-dark&mode=dark" alt="clevirrr's Activity Graph" />
-</p>
-
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
